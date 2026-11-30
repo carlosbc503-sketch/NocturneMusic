@@ -37,7 +37,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          NocturneMusic_Android_Project_fixed.zip
+          unzip -o NocturneMusic_Android_Project_fixed.zip -d source
 
       - name: Build debug APK
         run: |
